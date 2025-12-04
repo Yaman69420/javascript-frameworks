@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alpine Oefeningen</title>
+    <script type="module" src="../js/main.js"></script>
+</head>
+<body class="p-4 bg-light">
+<div class="container">
+    <div class="card p-3 shadow-sm" x-data="{ bgKleur: 'black' }">
+        <h4 class="card-title">Test Box</h4>
+        <input type="text" class="form-control mb-2" x-model="bgKleur">
+        <div class="p-5 text-white" :style="{ backgroundColor: bgKleur }">Kleur mij</div>
+    </div>
+</div>
+</body>
+</html>
+
+<!--<!doctype html>-->
+<!--<html lang="nl">-->
+<!--<head>-->
+<!--    <meta charset="utf-8">-->
+<!--    <meta name="viewport" content="width=device-width, initial-scale=1">-->
+<!--    <title>Oefening 2.1 - Gebruikerspaneel</title>-->
+<!--    <script type="module" src="./js/main.js"></script>-->
+<!--</head>-->
+<!--<body class="p-4 bg-light">-->
+
+<!--<div class="card p-3">-->
+<!--    <h4>Kleurkiezer</h4>-->
+<!--    <input type="text" class="form-control mb-3" placeholder="Typ een kleur…">-->
+<!--    <div class="p-4 border rounded" id="kleur-preview">-->
+<!--        Dit is een voorbeeldvaak.-->
+<!--    </div>-->
+<!--</div>-->
+<!--</body>-->
+<!--</html>-->

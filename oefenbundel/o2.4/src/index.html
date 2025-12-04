@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alpine Oefeningen</title>
+    <script type="module" src="../js/main.js"></script>
+</head>
+<body class="p-4 bg-light">
+<div class="container mt-4" x-data="{ visible: false }">
+    <button class="btn btn-dark mb-3"
+            @click="visible = true; setTimeout(() => visible = false, 2000)">
+        Toon en verberg (2s)
+    </button>
+
+    <div x-show="visible" class="alert alert-primary">
+        <strong>x-show:</strong> Ik ben er altijd, soms zie je me gewoon niet.
+    </div>
+
+    <template x-if="visible">
+        <div class="alert alert-success">
+            <strong>x-if:</strong> Ik bestond net nog niet. Ik ben vers aangemaakt.
+        </div>
+    </template>
+</div>
+</body>
+</html>

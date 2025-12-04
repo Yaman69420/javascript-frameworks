@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alpine Oefeningen</title>
+    <script type="module" src="../js/main.js"></script>
+</head>
+<body class="p-4 bg-light">
+<div class="row gap-4">
+    <div class="card p-3 shadow-sm" x-data>
+        <h5 class="card-title">De Trigger</h5>
+        <p class="text-muted small">Verstuurt een event naar de 'window'.</p>
+
+        <button class="btn btn-primary" @click="$dispatch('increment')">
+            Verhoog teller elders
+        </button>
+    </div>
+
+    <div class="card p-3 shadow-sm"
+         x-data="{ count: 0 }"
+         @increment.window="count++">
+
+        <h5 class="card-title">De Scorebord</h5>
+        <div class="display-4" x-text="count">0</div>
+        <p class="text-muted small">Luistert naar events op globaal niveau.</p>
+    </div>
+</div>
+</body>
+</html>
